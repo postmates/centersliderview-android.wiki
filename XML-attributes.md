@@ -1,11 +1,11 @@
-<attr name="baseLineColor" format="color" />
-<attr name="baseLineTextSize" format="dimension" />
-<attr name="baseLineTextColor" format="color" />
-<attr name="centerAnimationDuration" format="integer" />
-<attr name="paintColorFade" format="color" />
-<attr name="tickHeightLarge" format="dimension" />
-<attr name="tickHeightSmall" format="dimension" />
-<attr name="tooltipHeight" format="dimension" />
-<attr name="tooltipTextColor" format="color" />
-<attr name="tooltipTextSize" format="dimension" />
-<attr name="unitReference" format="reference" /> <!-- this should be plurals attr -->
+* <attr name="baseLineColor" format="color" />
+* <attr name="baseLineTextSize" format="dimension" />
+* <attr name="baseLineTextColor" format="color" />
+* <attr name="centerAnimationDuration" format="integer" />
+* <attr name="paintColorFade" format="color" />
+* <attr name="tickHeightLarge" format="dimension" />
+* <attr name="tickHeightSmall" format="dimension" />
+* <attr name="tooltipHeight" format="dimension" />
+* <attr name="tooltipTextColor" format="color" />
+* <attr name="tooltipTextSize" format="dimension" />
+* <attr name="unitReference" format="reference" /> <!-- this should be plurals attr -->
