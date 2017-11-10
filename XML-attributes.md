@@ -1,8 +1,13 @@
-* baseLineColor" format="color" />
-* baseLineTextSize" format="dimension" />
-* baseLineTextColor" format="color" />
-* centerAnimationDuration" format="integer" />
-* paintColorFade" format="color" />
+Customizable attributes in xml:
+
+|attribute|format type|
+|---|---|
+|app:baseLineColor|color|
+|baseLineTextSize|dimension|
+|baseLineTextColor|color|
+|centerAnimationDuration|integer|
+|paintColorFade|color|
+
 * tickHeightLarge" format="dimension" />
 * tickHeightSmall" format="dimension" />
 * tooltipHeight" format="dimension" />
