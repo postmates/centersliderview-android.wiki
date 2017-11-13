@@ -1,6 +1,6 @@
 Customizable attributes in xml:
 
-Add the app namespace using `res-auto` to the proper layout, then prefix any attribute you want to change with `app:`.
+Add the app namespace using `res-auto` to the proper layout, then prefix any attribute you want to change with `app:`.  The example below shows the defaults.
 ```
 xmlns:app="http://schemas.android.com/apk/res-auto"
 ...
@@ -11,16 +11,23 @@ xmlns:app="http://schemas.android.com/apk/res-auto"
     android:background="@android:color/black"
     app:baseLineColor="@android:color/white"
     app:baseLineTextColor="@android:color/white"
+    app:baseLineTextSize="15sp"
+    app:centerAnimationDuration="300"
     app:paintColorFade="@android:color/black"
-    app:unitReference="@plurals/minutes" />
+    app:tickHeightLarge="12dp"
+    app:tickHeightSmall="6dp"
+    app:tooltipHeight="48dp"
+    app:tooltipTextColor="@android:color/white"
+    app:tooltipTextSize="18sp"
+    app:unitReference="@plurals/center_slider_view_units" />
 ```
 
 |attribute|format type| description|
 |---|---|---|
 |baseLineColor|color| changes the color of the baseline |
-|baseLineTextSize|dimension| changes the size of the baseline text |
 |baseLineTextColor|color| changes the color of the baseline text |
-|centerAnimationDuration|integer| determines the animation duration for re-centering |
+|baseLineTextSize|dimension| changes the size of the baseline text |
+|centerAnimationDuration|integer| the re-centering animation duration in milliseconds |
 |paintColorFade|color| fade color at the ends |
 |tickHeightLarge|dimension|height of the large ticks in the baseline|
 |tickHeightSmall|dimension|height of the small ticks in the baseline|
