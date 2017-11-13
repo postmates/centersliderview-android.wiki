@@ -8,6 +8,7 @@ xmlns:app="http://schemas.android.com/apk/res-auto"
 <com.postmates.android.merchant.widgets.CenterSliderView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
+    android:background="@android:color/black"
     app:baseLineColor="@android:color/white"
     app:baseLineTextColor="@android:color/white"
     app:paintColorFade="@android:color/black"
