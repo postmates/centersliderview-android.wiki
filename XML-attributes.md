@@ -9,10 +9,9 @@ These
 |baseLineTextColor|color| changes the color of the baseline text |
 |centerAnimationDuration|integer| determines the animation duration for re-centering |
 |paintColorFade|color| fade color at the ends |
-
-* tickHeightLarge" format="dimension" />
-* tickHeightSmall" format="dimension" />
-* tooltipHeight" format="dimension" />
-* tooltipTextColor" format="color" />
-* tooltipTextSize" format="dimension" />
-* unitReference" format="reference" /> <!-- this should be plurals attr -->
+|tickHeightLarge|dimension|height of the large ticks in the baseline|
+|tickHeightSmall|dimension|height of the small ticks in the baseline|
+|tooltipHeight|dimension| height of the tooltip itself (should leave enough space for the text)|
+|tooltipTextColor|color| color of tooltip text|
+|tooltipTextSize|dimension| text size of the tooltip|
+|unitReference|reference| this should be a reference to a plurals string attribute for the tooltip units|
