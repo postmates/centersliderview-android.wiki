@@ -1,6 +1,18 @@
 Customizable attributes in xml:
 
-These 
+Add the app auto auto namespace to the proper layout, then prefix any attribute you want to change with `app:`:
+```
+xmlns:app="http://schemas.android.com/apk/res-auto"
+...
+
+<com.postmates.android.merchant.widgets.CenterSliderView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:baseLineColor="@android:color/white"
+    app:baseLineTextColor="@android:color/white"
+    app:paintColorFade="#000000"
+    app:unitReference="@plurals/minutes" />
+```
 
 |attribute|format type| description|
 |---|---|---|
