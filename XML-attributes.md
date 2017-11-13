@@ -1,6 +1,6 @@
 Customizable attributes in xml:
 
-Add the app auto auto namespace to the proper layout, then prefix any attribute you want to change with `app:`:
+Add the app namespace using `res-auto` to the proper layout, then prefix any attribute you want to change with `app:`.
 ```
 xmlns:app="http://schemas.android.com/apk/res-auto"
 ...
@@ -10,7 +10,7 @@ xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_height="wrap_content"
     app:baseLineColor="@android:color/white"
     app:baseLineTextColor="@android:color/white"
-    app:paintColorFade="#000000"
+    app:paintColorFade="@android:color/black"
     app:unitReference="@plurals/minutes" />
 ```
 
