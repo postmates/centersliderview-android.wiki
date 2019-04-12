@@ -40,4 +40,4 @@ It's possible to further customize the CenterSliderView's dragger or tooltip dra
 ```
 
 This combination would produce an image like this
-![Demo Overrides](./doc_files/override_drawable_demo.png)
+![Demo Overrides](https://github.com/postmates/centersliderview-android/blob/master/doc_files/override_drawable_demo.png)
