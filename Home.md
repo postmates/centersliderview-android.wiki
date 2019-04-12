@@ -1,1 +1,1 @@
-There isn't much to say here.  You might be looking for the [xml attributes](https://github.com/postmates/centersliderview-android/wiki/XML-attributes) page
+There isn't much to say here.  You might be looking for the [xml attributes](https://github.com/postmates/centersliderview-android/wiki/XML-attributes) page or the [drawable override](https://github.com/postmates/centersliderview-android/wiki/Drawable-Overrides) page
