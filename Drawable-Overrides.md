@@ -39,5 +39,5 @@ It's possible to further customize the CenterSliderView's dragger or tooltip dra
     <integer name="CenterSliderView__tooltipStrokeWidth" tools:override="true">8</integer>
 ```
 
-This combination would produce an image like this
+The combination of these resource values would produce an image like this:
 ![Demo Overrides](https://github.com/postmates/centersliderview-android/blob/master/doc_files/override_drawable_demo.png)
